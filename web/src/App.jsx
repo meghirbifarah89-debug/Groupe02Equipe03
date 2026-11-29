@@ -1,4 +1,4 @@
-// [YATHREB] Routes de l'application
+// Routes de l'application
 import { Routes, Route, Navigate, useLocation } from 'react-router-dom';
 import Navbar from './components/Navbar';
 import FoodBackground from './components/FoodBackground';

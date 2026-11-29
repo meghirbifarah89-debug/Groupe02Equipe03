@@ -1,4 +1,4 @@
-// [YATHREB] Page de connexion
+Page de connexion
 import { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { useAuth } from '../context/AuthContext';

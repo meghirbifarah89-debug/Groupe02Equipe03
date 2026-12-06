@@ -79,7 +79,7 @@ npm install
 - Placer la clé du compte de service Firebase dans `backend/serviceAccountKey.json`.
 - Créer un administrateur (une seule fois) :
   ```bash
-  npm run seed:admin -- admin@campussave.tn MotDePasse123
+  npm run seed:admin -- admin@campussave.tn Admin2026!
   ```
 - Lancer le serveur :
   ```bash
